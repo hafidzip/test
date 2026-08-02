@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@keyframes lockSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.lock-spin {
+  animation: lockSpin 6s linear infinite;
+}
